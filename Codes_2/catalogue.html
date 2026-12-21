@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue | Sami Fashion Outlet</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="catalogue.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-brand" href="index.html" aria-label="Sami Fashion Outlet home">
+                <span class="nav-monogram" aria-hidden="true">S</span>
+                <span class="nav-brand-text">Sami<span>Fashion Outlet</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalogue.html" aria-current="page">Catalogue</a></li>
+                <li><a class="nav-store" href="https://www.google.com/maps/search/?api=1&amp;query=Sami+Fashion+Outlet+La+Caverne+Vacoas+Mauritius">Visit us <span aria-hidden="true">&nearr;</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container catalogue">
+        <h1>Catalogue</h1>
+        <section aria-labelledby="casual-heading">
+            <div class="catalogue-section-header">
+                <h2 id="casual-heading" class="catalogue-heading">Casual</h2>
+                <div class="catalogue-controls">
+                    <button class="catalogue-arrow" id="casual-previous" type="button" aria-label="Show previous dresses" aria-controls="casual-products" disabled>&larr;</button>
+                    <button class="catalogue-arrow" id="casual-next" type="button" aria-label="Show more dresses" aria-controls="casual-products">&rarr;</button>
+                </div>
+            </div>
+            <div class="product-grid" id="casual-products">
+                <article class="product-card">
+                    <a class="product-image-link" href="details/black-dress.html" aria-label="View Black Dress details">
+                        <img src="images_catalogue/casual/black_dress_rs600.webp" alt="Black dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>Black Dress</h3>
+                        <p class="product-price">Rs 600</p>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <a class="product-image-link" href="details/flowery-dress.html" aria-label="View Flowery Dress details">
+                        <img src="images_catalogue/casual/flowery_dress_rs600.jpg" alt="Flowery dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>Flowery Dress</h3>
+                        <p class="product-price">Rs 600</p>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <a class="product-image-link" href="details/red-dress.html" aria-label="View Red Dress details">
+                        <img src="images_catalogue/casual/red_dress_rs600.jpg" alt="Red dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>Red Dress</h3>
+                        <p class="product-price">Rs 600</p>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <a class="product-image-link" href="details/white-dress.html" aria-label="View White Dress details">
+                        <img src="images_catalogue/casual/white_dress_rs700.webp" alt="White dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>White Dress</h3>
+                        <p class="product-price">Rs 700</p>
+                    </div>
+                </article>
+                <article class="product-card" hidden>
+                    <a class="product-image-link" href="details/purple-dress.html" aria-label="View Purple Dress details">
+                        <img src="images_catalogue/casual/purple_dress_rs900.webp" alt="Purple dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>Purple Dress</h3>
+                        <p class="product-price">Rs 900</p>
+                    </div>
+                </article>
+                <article class="product-card" hidden>
+                    <a class="product-image-link" href="details/romana-dress.html" aria-label="View Romana Dress details">
+                        <img src="images_catalogue/casual/romana_dress_rs1200.webp" alt="Romana dress" loading="lazy">
+                    </a>
+                    <div class="product-details">
+                        <h3>Romana Dress</h3>
+                        <p class="product-price">Rs 1,200</p>
+                    </div>
+                </article>
+            </div>
+            <p class="catalogue-status" id="casual-status" role="status">Showing dresses 1–4 of 6</p>
+        </section>
+    </main>
+</body>
+</html>
